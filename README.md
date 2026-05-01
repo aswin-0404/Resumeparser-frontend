@@ -1,16 +1,94 @@
-# React + Vite
+# Resume Parser & Job Matching – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview  
+This frontend is built using React and Tailwind CSS to provide a user interface for the Resume Parser and Job Matching system.
 
-Currently, two official plugins are available:
+It allows users to upload resumes, edit parsed data, browse job listings, and evaluate candidate-job fitment through a scoring interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Tech Stack & Usage  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### React 18  
+Used to build a dynamic, component-based user interface.
 
-## Expanding the ESLint configuration
+### Tailwind CSS  
+Used for styling and creating responsive UI components.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Axios  
+Used to communicate with backend APIs.
+
+---
+
+## Core Features  
+
+### Resume Upload  
+- Upload PDF/DOCX files  
+- Sends file to backend  
+- Shows upload state  
+
+---
+
+### Resume Parsing  
+- Automatically triggered after upload  
+- Displays extracted data  
+- Fields:
+  - Name  
+  - Email  
+  - Phone  
+  - Skills  
+  - Experience  
+
+---
+
+### Editable Candidate Form  
+- Users can modify parsed data  
+- Ensures correctness before saving  
+
+---
+
+### Job Listing  
+- Fetch jobs from backend  
+- Display:
+  - Title  
+  - Skills  
+  - Experience  
+  - Location  
+
+- Includes:
+  - “Match Against Job” button  
+
+---
+
+### Fitment Scoring UI  
+
+Displays:
+
+- Score percentage  
+- Matched skills  
+- Missing skills  
+- Experience gap  
+
+#### Color Coding:
+- 🟢 Green → Score > 70%  
+- 🟡 Yellow → 40% – 70%  
+- 🔴 Red → Score < 40%  
+
+---
+
+### Candidate Database  
+- List all candidates  
+- Display:
+  - Name  
+  - Email  
+  - Skills  
+  - Experience  
+
+---
+## How to Run the Project  
+
+Clone the repository: git clone https://github.com/aswin-0404/Resumeparser-frontend.git
+
+Open the project in VS code.
+
+Run the application
